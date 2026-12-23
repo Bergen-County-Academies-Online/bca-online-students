@@ -1,0 +1,26 @@
+:root{--navy:#102b50;--blue:#2057a3;--background:#f4f7fb;--ink:#172438;--muted:#536174}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--background);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.brand{color:white;font-size:21px;font-weight:800;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:9px}
+nav a{color:white;text-decoration:none;font-size:14px;font-weight:bold;padding:9px 13px;border-radius:7px}
+nav a:hover,nav a:focus-visible{background:#294a72}
+main{width:min(1100px,88%);margin:48px auto;min-height:65vh}
+h1{color:var(--navy);font-size:clamp(32px,5vw,48px);line-height:1.15;margin:0 0 14px}
+h2{color:var(--navy);margin-top:38px;margin-bottom:12px}
+.intro{max-width:760px;color:var(--muted);font-size:17px;margin-bottom:30px}
+.link-list,.portal-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:22px}
+.resource-link,.portal-link{display:flex;flex-direction:column;justify-content:space-between;min-height:145px;padding:21px 23px;border:none;border-radius:12px;box-shadow:none;color:white;text-decoration:none;transition:background-color .15s ease}
+.resource-link strong,.portal-link strong{display:block;color:white;font-size:19px;font-weight:750;line-height:1.3}
+.description{display:block;margin-top:8px;color:#edf3ff;font-size:14px;line-height:1.5}
+.visit{display:block;margin-top:16px;color:white;font-size:13px;font-weight:bold}
+.blue{background:#173e70}.blue:hover{background:#285b98}
+.teal{background:#006b68}.teal:hover{background:#00847f}
+.purple{background:#493477}.purple:hover{background:#604895}
+.red{background:#963b4b}.red:hover{background:#b34b5a}
+.back-button{display:inline-block;margin-bottom:25px;color:var(--blue);font-weight:bold;text-decoration:none}
+.back-button:hover{text-decoration:underline}
+footer{background:var(--navy);color:white;padding:22px 6%;text-align:center;font-size:13px;margin-top:55px}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column}main{margin:35px auto}.link-list,.portal-list{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
